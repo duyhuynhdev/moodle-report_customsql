@@ -140,7 +140,7 @@ $string['privacy_you'] = 'You';
 $string['query_deleted'] = 'Query deleted';
 $string['query_edited'] = 'Query edited';
 $string['query_viewed'] = 'Query viewed';
-$string['queryfailed'] = 'Error when executing the query: {$a}';
+$string['queryfailed'] = 'Error when executing the query: <code"><pre style="color: red;">{$a}</pre></code>';
 $string['querylimit'] = 'Limit on rows returned';
 $string['querylimitdefault'] = 'Default limit on rows returned';
 $string['querylimitdefault_desc'] = 'To avoid accidents where a query return a huge number of rows which might overload the server, each query has a limit to the number of rows it can return. This is the default value for that limit for new queries.';
